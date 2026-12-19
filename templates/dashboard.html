@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="toolbar">
+  <h1>Deadline tugasmu</h1>
+  <div class="actions">
+    <form method="post" action="{{ url_for('test_email') }}">
+      <input type="hidden" name="csrf" value="{{ csrf_token() }}">
+      <button class="ghost">Kirim email tes</button>
+    </form>
+    <a class="button" href="{{ url_for('new_task') }}">+ Tambah tugas</a>
+  </div>
+</div>
+
+{% for task in tasks %}
+<article class="card task {{ task.status }}">
+  <div class="top">
+    <h2>{{ task.title }}</h2>
+    <span class="badge">{{ task.label }}</span>
+  </div>
+  <p class="meta">{% if task.course %}{{ task.course }} · {% endif %}{{ task.when }} WIB</p>
+  {% if task.notes %}<p>{{ task.notes }}</p>{% endif %}
+  <p class="chips">
+    {% for name, state in task.chips %}
+    <span class="chip {{ state }}">{{ name }}{% if state == 'sent' %} ✓ terkirim{% elif state == 'skipped' %} (dilewati){% endif %}</span>
+    {% endfor %}
+  </p>
+  <div class="actions">
+    <form method="post" action="{{ url_for('toggle_done', task_id=task.id) }}">
+      <input type="hidden" name="csrf" value="{{ csrf_token() }}">
+      <button>{{ 'Batalkan selesai' if task.done else 'Tandai selesai' }}</button>
+    </form>
+    <a class="button ghost" href="{{ url_for('edit_task', task_id=task.id) }}">Ubah</a>
+    <form method="post" action="{{ url_for('delete_task', task_id=task.id) }}"
+          onsubmit="return confirm('Hapus tugas ini?')">
+      <input type="hidden" name="csrf" value="{{ csrf_token() }}">
+      <button class="ghost danger">Hapus</button>
+    </form>
+  </div>
+</article>
+{% else %}
+<p class="card empty">Belum ada tugas. Klik "Tambah tugas" untuk mulai.</p>
+{% endfor %}
+{% endblock %}
