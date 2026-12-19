@@ -1,0 +1,34 @@
+uji: 60 dijalankan, gagal=0, galat=0
+
+== baseline_5_modul
+app.py             baris 239/244 =  97.95%   arc  80/102 =  78.43%
+reminder.py        baris  86/ 86 = 100.00%   arc  39/ 44 =  88.64%
+mailer.py          baris  31/ 31 = 100.00%   arc   9/ 12 =  75.00%
+db.py              baris  14/ 14 = 100.00%   arc   0/  0 = 100.00%
+config.py          baris  13/ 13 = 100.00%   arc  10/ 10 = 100.00%
+TOTAL              baris 383/388 =  98.71%   arc 138/168 =  82.14%
+
+== semua_7_modul
+app.py             baris 239/244 =  97.95%   arc  80/102 =  78.43%
+reminder.py        baris  86/ 86 = 100.00%   arc  39/ 44 =  88.64%
+mailer.py          baris  31/ 31 = 100.00%   arc   9/ 12 =  75.00%
+db.py              baris  14/ 14 = 100.00%   arc   0/  0 = 100.00%
+config.py          baris  13/ 13 = 100.00%   arc  10/ 10 = 100.00%
+scheduling.py      baris 131/131 = 100.00%   arc  90/ 92 =  97.83%
+heap_reminder.py   baris 103/103 = 100.00%   arc  36/ 54 =  66.67%
+TOTAL              baris 617/622 =  99.20%   arc 264/314 =  84.08%
+app.py belum tercakup: [294, 295, 296, 297, 298]
+reminder.py belum tercakup: []
+mailer.py belum tercakup: []
+db.py belum tercakup: []
+config.py belum tercakup: []
+scheduling.py belum tercakup: []
+heap_reminder.py belum tercakup: []
+
+== baseline_tanpa_blok_main
+app.py             baris 238/238 = 100.00%   arc  79/100 =  79.00%
+reminder.py        baris  86/ 86 = 100.00%   arc  39/ 44 =  88.64%
+mailer.py          baris  31/ 31 = 100.00%   arc   9/ 12 =  75.00%
+db.py              baris  14/ 14 = 100.00%   arc   0/  0 = 100.00%
+config.py          baris  13/ 13 = 100.00%   arc  10/ 10 = 100.00%
+TOTAL              baris 382/382 = 100.00%   arc 137/166 =  82.53%

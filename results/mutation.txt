@@ -1,0 +1,10 @@
+TERTANGKAP  M1 abaikan versi (lazy invalidation hilang)
+TERTANGKAP  M2 ambang '<' bukan '<='
+TERTANGKAP  M3 tak cek now < deadline
+LOLOS       M4 tak cek status selesai
+TERTANGKAP  M5 event gagal tidak dijadwalkan ulang
+TERTANGKAP  M6 tak re-push setelah edit ke-2 dst
+TERTANGKAP  M7 flag skipped tidak diisi
+TERTANGKAP  M8 kunci heap = tenggat, bukan waktu event
+TERTANGKAP  M9 hanya satu tahap dicatat
+skor mutasi: 8/9

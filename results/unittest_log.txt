@@ -1,0 +1,67 @@
+test_belum_waktunya (tests.test_app.RemindMeTest.test_belum_waktunya) ... ok
+test_deadline_lampau_ditolak (tests.test_app.RemindMeTest.test_deadline_lampau_ditolak) ... ok
+test_email_ganda_ditolak (tests.test_app.RemindMeTest.test_email_ganda_ditolak) ... ok
+test_gagal_kirim_dicoba_lagi (tests.test_app.RemindMeTest.test_gagal_kirim_dicoba_lagi) ... ok
+test_hapus_tugas_menghapus_catatan_pengingat (tests.test_app.RemindMeTest.test_hapus_tugas_menghapus_catatan_pengingat) ... ok
+test_harus_pilih_pengingat (tests.test_app.RemindMeTest.test_harus_pilih_pengingat) ... ok
+test_kata_sandi_disimpan_sebagai_hash (tests.test_app.RemindMeTest.test_kata_sandi_disimpan_sebagai_hash) ... ok
+test_mepet_deadline_hanya_satu_email (tests.test_app.RemindMeTest.test_mepet_deadline_hanya_satu_email) ... ok
+test_post_tanpa_token_ditolak (tests.test_app.RemindMeTest.test_post_tanpa_token_ditolak) ... ok
+test_selesai_dan_terlewat_tidak_diingatkan (tests.test_app.RemindMeTest.test_selesai_dan_terlewat_tidak_diingatkan) ... ok
+test_tiga_tahap_masing_masing_sekali (tests.test_app.RemindMeTest.test_tiga_tahap_masing_masing_sekali) ... ok
+test_tombol_email_tes (tests.test_app.RemindMeTest.test_tombol_email_tes) ... ok
+test_tugas_orang_lain_tidak_bisa_diakses (tests.test_app.RemindMeTest.test_tugas_orang_lain_tidak_bisa_diakses) ... ok
+test_ubah_deadline_mengulang_pengingat (tests.test_app.RemindMeTest.test_ubah_deadline_mengulang_pengingat) ... ok
+test_wajib_login (tests.test_app.RemindMeTest.test_wajib_login) ... ok
+test_daftar_email_tidak_valid (tests.test_extra.AppExtraTest.test_daftar_email_tidak_valid) ... ok
+test_daftar_kata_sandi_pendek (tests.test_extra.AppExtraTest.test_daftar_kata_sandi_pendek) ... ok
+test_daftar_nama_kosong (tests.test_extra.AppExtraTest.test_daftar_nama_kosong) ... ok
+test_email_tes_galat_dan_smtp_aktif (tests.test_extra.AppExtraTest.test_email_tes_galat_dan_smtp_aktif) ... ok
+test_foreign_key_aktif_dan_cascade (tests.test_extra.AppExtraTest.test_foreign_key_aktif_dan_cascade) ... ok
+test_halaman_ubah_get_dan_tugas_baru_get (tests.test_extra.AppExtraTest.test_halaman_ubah_get_dan_tugas_baru_get) ... ok
+test_masuk_gagal (tests.test_extra.AppExtraTest.test_masuk_gagal) ... ok
+test_masuk_keluar_berhasil (tests.test_extra.AppExtraTest.test_masuk_keluar_berhasil) ... ok
+test_load_env (tests.test_extra.ConfigTest.test_load_env) ... ok
+test_tanpa_berkas_env (tests.test_extra.ConfigTest.test_tanpa_berkas_env) ... ok
+test_catatan_tugas_masuk_isi_email (tests.test_extra.DefaultsTest.test_catatan_tugas_masuk_isi_email) ... ok
+test_default_send_dan_now (tests.test_extra.DefaultsTest.test_default_send_dan_now) ... ok
+test_daftar_email_tidak_valid (tests.test_extra.FormAndDashboardTest.test_daftar_email_tidak_valid) ... ok
+test_daftar_kata_sandi_pendek (tests.test_extra.FormAndDashboardTest.test_daftar_kata_sandi_pendek) ... ok
+test_daftar_nama_kosong (tests.test_extra.FormAndDashboardTest.test_daftar_nama_kosong) ... ok
+test_dasbor_terlewat_dan_riwayat_dilewati (tests.test_extra.FormAndDashboardTest.test_dasbor_terlewat_dan_riwayat_dilewati) ... ok
+test_email_tes_galat_dan_smtp_aktif (tests.test_extra.FormAndDashboardTest.test_email_tes_galat_dan_smtp_aktif) ... ok
+test_foreign_key_aktif_dan_cascade (tests.test_extra.FormAndDashboardTest.test_foreign_key_aktif_dan_cascade) ... ok
+test_halaman_ubah_get_dan_tugas_baru_get (tests.test_extra.FormAndDashboardTest.test_halaman_ubah_get_dan_tugas_baru_get) ... ok
+test_masuk_gagal (tests.test_extra.FormAndDashboardTest.test_masuk_gagal) ... ok
+test_masuk_keluar_berhasil (tests.test_extra.FormAndDashboardTest.test_masuk_keluar_berhasil) ... ok
+test_tanggal_tidak_valid_dan_judul_kosong (tests.test_extra.FormAndDashboardTest.test_tanggal_tidak_valid_dan_judul_kosong) ... ok
+test_ubah_tugas_dengan_galat (tests.test_extra.FormAndDashboardTest.test_ubah_tugas_dengan_galat) ... ok
+test_galat_smtp_diteruskan (tests.test_extra.MailerTest.test_galat_smtp_diteruskan) ... ok
+test_mode_simulasi_mencetak (tests.test_extra.MailerTest.test_mode_simulasi_mencetak) ... ok
+test_ssl_tanpa_starttls (tests.test_extra.MailerTest.test_ssl_tanpa_starttls) ... ok
+test_starttls_login_dan_kirim (tests.test_extra.MailerTest.test_starttls_login_dan_kirim) ... ok
+test_tanpa_login_bila_user_kosong (tests.test_extra.MailerTest.test_tanpa_login_bila_user_kosong) ... ok
+test_format_remaining_menit (tests.test_extra.SchedulerThreadTest.test_format_remaining_menit) ... ok
+test_penjadwal_berjalan_berulang_dan_selamat_dari_galat (tests.test_extra.SchedulerThreadTest.test_penjadwal_berjalan_berulang_dan_selamat_dari_galat) ... ok
+test_event_usang_dibuang_dan_dihitung (tests.test_scheduling.BoundaryTest.test_event_usang_dibuang_dan_dihitung) ... ok
+test_kasus_batas_identik_dan_sesuai_harapan (tests.test_scheduling.BoundaryTest.test_kasus_batas_identik_dan_sesuai_harapan) ... ok
+test_build_dengan_now_menyaring_kedaluwarsa_dan_setara_scan (tests.test_scheduling.BuildTest.test_build_dengan_now_menyaring_kedaluwarsa_dan_setara_scan) ... ok
+test_build_melewati_tugas_selesai (tests.test_scheduling.CoverageGapTest.test_build_melewati_tugas_selesai) ... ok
+test_edit_saat_kirim_membatalkan_pencatatan (tests.test_scheduling.CoverageGapTest.test_edit_saat_kirim_membatalkan_pencatatan) ... ok
+test_event_milik_tugas_terhapus_dibuang (tests.test_scheduling.CoverageGapTest.test_event_milik_tugas_terhapus_dibuang) ... ok
+test_pembeda_acak (tests.test_scheduling.DifferentialTest.test_pembeda_acak) ... ok
+test_invarian_pada_urutan_acak (tests.test_scheduling.InvariantTest.test_invarian_pada_urutan_acak) ... ok
+test_edit_saat_pengiriman (tests.test_sql.FaultTest.test_edit_saat_pengiriman)
+Tenggat diubah ketika email sedang dikirim. ... ok
+test_gagal_catat_setelah_smtp_sukses_menghasilkan_duplikat (tests.test_sql.FaultTest.test_gagal_catat_setelah_smtp_sukses_menghasilkan_duplikat)
+SMTP sukses, pencatatan gagal -> email terkirim lagi pada siklus berikut (at-least-once). ... ok
+test_perubahan_tidak_mengganggu_tugas_lain_saat_gagal (tests.test_sql.FaultTest.test_perubahan_tidak_mengganggu_tugas_lain_saat_gagal) ... ok
+test_restart_tidak_mengirim_ulang_tahap_tercatat (tests.test_sql.FaultTest.test_restart_tidak_mengirim_ulang_tahap_tercatat) ... ok
+test_pembeda_acak_sql (tests.test_sql.SqlDifferentialTest.test_pembeda_acak_sql) ... ok
+test_tugas_dihapus_tanpa_refresh_dilewati (tests.test_sql.StaleRowTest.test_tugas_dihapus_tanpa_refresh_dilewati) ... ok
+test_dua_proses_pekerja_menghasilkan_duplikat (tests.test_sql.TwoWorkersTest.test_dua_proses_pekerja_menghasilkan_duplikat) ... ok
+
+----------------------------------------------------------------------
+Ran 60 tests in 10.235s
+
+OK
